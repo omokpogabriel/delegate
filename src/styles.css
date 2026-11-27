@@ -531,6 +531,10 @@ footer .wrap{align-items:flex-start}
 .nav nav a{white-space:nowrap}
 .logo .trk{white-space:nowrap}
 @media (max-width:520px){.logo .trk{display:none}}
+.prose .tbl{overflow-x:auto;margin:16px 0}
+.prose table{border-collapse:collapse;width:100%;font-size:.92rem}
+.prose th,.prose td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.prose th{background:var(--brand-soft)}
 .prose .callout,.ex .callout{margin:22px 0 4px;padding:14px 16px;border-radius:var(--r);background:var(--brand-soft);border-left:4px solid var(--brand);font-size:.95rem}
 .prose .callout code{background:var(--surface)}
 /* Go deep (optional depth after the quiz) */

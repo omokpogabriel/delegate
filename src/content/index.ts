@@ -12,6 +12,7 @@ import { week17, week18, week19, week20 } from "./weeks17-20";
 import { week21 } from "./week21";
 import { week23, week24 } from "./weeks23-24";
 import { l1_5, l1_6, l2_5, l3_5, l7_5, l9_6, l10_7 } from "./upgrade-w1-10";
+import { l15_6 } from "./lab15-6";
 import { UPGRADES } from "./lectures";
 import { CORE_VIDEOS } from "./videos";
 import { E_LINKS, E_MONTHS } from "./engineer/course";
@@ -126,7 +127,7 @@ export const AGENTS = makeTrack("agents", "", "", "AI agent user", MONTHS, LINKS
     9: [...week9, l9_6],
     10: [...week10, lesson10_6, l10_7],
     11: week11, 12: week12,
-    13: week13, 14: week14, 15: week15, 16: week16,
+    13: week13, 14: week14, 15: [...week15, l15_6], 16: week16,
     17: week17, 18: week18, 19: week19, 20: week20, 21: week21,
     23: week23, 24: week24,
     22: week22,

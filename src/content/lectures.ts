@@ -1,4 +1,5 @@
 import type { LessonUpgrade } from "./types";
+import { up15_6 } from "./lab15-6";
 import { U } from "./unis";
 
 // Upgrades for the agent-user track, layered onto lessons by id: objectives, beginner notes (`notes`, shown in the
@@ -9,6 +10,7 @@ import { U } from "./unis";
 const h = String.raw;
 
 export const UPGRADES: Record<string, LessonUpgrade> = {
+ "15-6": up15_6,
  "1-1": {
   objectives: ["Explain in your own words how a model writes an answer, one piece at a time","Describe what each training stage (pre-training, fine-tuning, practice with rewards) adds","Predict how the way you phrase a question changes what the model writes"],
   lectures: [U.mit191llm, U.cs229llm],
